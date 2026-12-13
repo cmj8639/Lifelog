@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<HealthData locale="ko_KR">
+<Record type="HKCategoryTypeIdentifierSleepAnalysis" sourceName="가상 Apple Watch" value="HKCategoryValueSleepAnalysisAsleepCore" startDate="2026-12-12 23:00:00 +0900" endDate="2026-12-13 02:00:00 +0900"/>
+<Record type="HKCategoryTypeIdentifierSleepAnalysis" sourceName="가상 Apple Watch" value="HKCategoryValueSleepAnalysisAsleepDeep" startDate="2026-12-13 02:00:00 +0900" endDate="2026-12-13 03:00:00 +0900"/>
+<Record type="HKCategoryTypeIdentifierSleepAnalysis" sourceName="가상 Apple Watch" value="HKCategoryValueSleepAnalysisAwake" startDate="2026-12-13 03:00:00 +0900" endDate="2026-12-13 03:15:00 +0900"/>
+<Record type="HKCategoryTypeIdentifierSleepAnalysis" sourceName="가상 Apple Watch" value="HKCategoryValueSleepAnalysisAsleepREM" startDate="2026-12-13 03:15:00 +0900" endDate="2026-12-13 07:15:00 +0900"/>
+<Record type="HKCategoryTypeIdentifierSleepAnalysis" sourceName="가상 Apple Watch" value="HKCategoryValueSleepAnalysisAsleep" startDate="2026-12-12 23:00:00 +0900" endDate="2026-12-13 03:00:00 +0900"/>
+</HealthData>
